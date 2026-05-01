@@ -1,0 +1,10 @@
+# Runtime dependencies — Python 3.10+
+#
+# aiohttp  -> async HTTP client used by the AI worker pool to talk to Ollama
+# pandas   -> CSV reading/writing and the time-bar date math
+#
+# These are deliberately the only two non-stdlib deps. Everything else
+# (regex, asyncio, logging, argparse, pathlib, json) ships with Python.
+
+aiohttp>=3.9.0
+pandas>=2.0.0

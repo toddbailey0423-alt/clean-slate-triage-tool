@@ -1,0 +1,12 @@
+# Optional dependencies for the OCR pre-processing workflow.
+#
+# Only needed if you're starting from a folder of PDFs and need to produce a
+# CSV for the triage tool (see docs/OCR_WORKFLOW.md).
+#
+# Install with:
+#   pip install -r requirements-ocr.txt
+#
+# This package additionally requires Tesseract OCR and Ghostscript installed
+# on your system. See docs/OCR_WORKFLOW.md for installer links.
+
+ocrmypdf>=17.0.0

@@ -1,0 +1,38 @@
+# Working directories created by the script at runtime
+input/
+output/
+processed/
+
+# Working directories used by the OCR workflow (tools/batch_ocr.py, tools/pdf_to_csv.py)
+ocr_output/
+ocr_input/
+pdfs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs and intermediate output
+*.log
+CleanSlate-Debug-*.log
+Review-*.csv
+ERRORS-*.csv
+QUARANTINE-*.csv
+Results-Stats-*.txt
+
+# Validation artifacts (not part of the project)
+test_pdfs/
+make_test_pdfs.py
+triage_input.csv
+ocr_output/
